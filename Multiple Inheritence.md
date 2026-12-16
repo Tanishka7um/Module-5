@@ -29,5 +29,7 @@ To write a Python program to calculate **Add, Sub & Division** using **Multiple 
 ## Output Example
 
 <img width="542" height="192" alt="Screenshot 2026-12-16 123158" src="https://github.com/user-attachments/assets/ff174d9e-e4ba-4844-a731-adce772c6e26" />
+
+
 ## RESULT
 Thus, the program is executed successfully.

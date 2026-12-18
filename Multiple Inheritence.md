@@ -1,7 +1,3 @@
-<img width="890" height="433" alt="Screenshot 2026-12-16 123218" src="https://github.com/user-attachments/assets/ee6d0e42-0e25-43d9-86b5-9de0047c33b8" /># Arithmetic Operations Using Multiple Inheritance in Python
-
-This Python program demonstrates **multiple inheritance** by performing basic arithmetic operations — Addition, Subtraction, and Division — using three classes.
-
 ## 🎯 Aim
 
 To write a Python program to calculate **Add, Sub & Division** using **Multiple Inheritance**.
